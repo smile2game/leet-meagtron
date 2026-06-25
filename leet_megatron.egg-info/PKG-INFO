@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: leet-megatron
+Version: 0.1.0
+Summary: Minimal educational re-implementation of NVIDIA Megatron-LM
+Requires-Python: >=3.10
+Requires-Dist: torch>=2.0

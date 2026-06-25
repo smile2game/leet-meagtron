@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leet-megatron"
+version = "0.1.0"
+description = "Minimal educational re-implementation of NVIDIA Megatron-LM"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["shared*", "layer0*", "layer1*", "layer2*", "layer3*", "layer4*"]

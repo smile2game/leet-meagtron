@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+layer0/__init__.py
+layer0/model.py
+layer0/test_layer0.py
+layer0/train.py
+leet_megatron.egg-info/PKG-INFO
+leet_megatron.egg-info/SOURCES.txt
+leet_megatron.egg-info/dependency_links.txt
+leet_megatron.egg-info/requires.txt
+leet_megatron.egg-info/top_level.txt
+shared/__init__.py
+shared/data.py
+shared/utils.py
